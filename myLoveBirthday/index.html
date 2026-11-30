@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday My Love ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ANIMATION CONTAINER -->
+    <div id="hearts"></div>
+
+    <!-- WELCOME SCREEN -->
+    <section id="welcome">
+
+        <div class="welcome-card">
+
+            <div class="envelope">💌</div>
+
+            <p class="welcome-small">A SPECIAL SURPRISE FOR YOU</p>
+
+            <h1>A Little Surprise</h1>
+
+            <h2>Made With Love ❤️</h2>
+
+            <p>
+                I have something special for you...
+                Are you ready, my love?
+            </p>
+
+            <button type="button" onclick="openSurprise()">
+                Open Your Surprise ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN WEBSITE -->
+    <main id="main-content" class="hidden">
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <p class="small-heading">
+                A SPECIAL DAY FOR SOMEONE SPECIAL
+            </p>
+
+            <div class="hero-decoration">🌸 ✨ 🌸</div>
+
+            <h1>Happy Birthday!</h1>
+
+            <h2>My Love ❤️</h2>
+
+            <p class="birthday-date">December 6, 2026</p>
+
+            <p id="typewriter"></p>
+
+            <div class="scroll-hint">
+                ↓ Scroll down for your surprises ↓
+            </div>
+
+        </section>
+
+
+        <!-- LETTER -->
+        <section class="letter-section">
+
+            <div class="section-card">
+
+                <div class="section-icon">💌</div>
+
+                <h2>A Letter For You</h2>
+
+                <div class="letter">
+
+                    <p>My love, my best friend, my soulmate, my everything,</p>
+
+                    <p>
+                       Wishing you the happiest birthday Kuthu! ❤️
+                    </p>
+
+                    <p>
+                        I love you so much more than words can ever explain. There are so many things I want to tell you, but sometimes words are just not enough to express how much you mean to me.
+                    </p>
+
+                    <p>
+                        I know I sometimes argue with you, but it's only because I want you, need you, and love having you close to me. No matter how much we fight, my love for you will never change.
+                    </p>
+
+                    <p>
+                       I want us to stay together forever, loving each other, taking care of each other, and being silly and playful together. I want to be by your side through every little moment, every happiness, and every difficulty. No matter what happens, I will always choose you and love you.
+                    </p>
+
+                    <p>
+                        I wish all your dreams come true and everything in your life turns out beautifully. You deserve all the happiness in the world, my love. I hope this new year of your life brings you endless smiles, success, and beautiful memories.
+                    </p>
+
+                    <p>Once again, happiest birthday, my love! ❤️</p>
+
+                    <p>I can't wait for the day I can come back and see you again. I miss you so much. I just want to be close to you, hold you, and spend all my time with you.</p>
+                    <p>I love you endlessly, Kuthu. Always remember that you have someone who loves you with all her heart.</p>
+
+                    <p> I love you endlessly, Kuthu. Always remember that you have someone who loves you with all her heart.
+
+Forever yours. ❤️</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMORIES -->
+        <section class="memories-section">
+
+            <div class="section-card">
+
+                <div class="section-icon">📸</div>
+
+                <h2>Our Beautiful Memories</h2>
+
+                <p>Every picture holds a special memory.</p>
+
+                <div class="photo-gallery">
+
+                    <div class="photo">
+                        <img src="C:\Users\HP\Desktop\myLoveBirthday\image\WhatsApp Image 2026-11-17 at 9.54.10 PM.jpeg" alt="Our memory 1">
+                        <p>Our First picture ❤️</p>
+                    </div>
+
+                    <div class="photo">
+                        <img src="C:\Users\HP\Desktop\myLoveBirthday\image\WhatsApp Image 2026-11-17 at 9.54.09 PM (1).jpeg" alt="Our memory 2">
+                        <p>A memory to keep 💗</p>
+                    </div>
+
+                    <div class="photo">
+                        <img src="C:\Users\HP\Desktop\myLoveBirthday\image\WhatsApp Image 2026-11-17 at 9.52.58 PM.jpeg" alt="Our memory 3">
+                        <p>Our Special moment 💕</p>
+                    </div>
+
+                    <div class="photo">
+                        <img src="C:\Users\HP\Desktop\myLoveBirthday\image\WhatsApp Image 2026-11-17 at 9.54.08 PM.jpeg" alt="Our memory 4">
+                        <p>Always together ❤️</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REASONS -->
+        <section class="reasons-section">
+
+            <div class="section-card">
+
+                <div class="section-icon">💗</div>
+
+                <h2>Reasons Why I Love You</h2>
+
+                <p>Click each little heart!</p>
+
+                <div class="heart-buttons">
+
+                    <button type="button" onclick="showReason(0)">❤️</button>
+
+                    <button type="button" onclick="showReason(1)">💕</button>
+
+                    <button type="button" onclick="showReason(2)">💗</button>
+
+                    <button type="button" onclick="showReason(3)">💖</button>
+
+                </div>
+
+                <p id="reason-message">
+                    Choose a heart to discover a little secret...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BIRTHDAY CAKE -->
+        <section class="cake-section">
+
+            <div class="section-card">
+
+                <div class="section-icon">🎂</div>
+
+                <h2>Make a Birthday Wish</h2>
+
+                <p>Close your eyes and make a wish, my love!</p>
+
+                <div id="cake">
+
+                    <div class="candles">
+
+                        <span class="candle">
+                            <span class="flame"></span>
+                        </span>
+
+                        <span class="candle">
+                            <span class="flame"></span>
+                        </span>
+
+                        <span class="candle">
+                            <span class="flame"></span>
+                        </span>
+
+                    </div>
+
+                    <div class="cake-body">🎂</div>
+
+                </div>
+
+                <p id="cake-message">
+                    Your special birthday wish is waiting...
+                </p>
+
+                <button
+                    type="button"
+                    id="cake-button"
+                    onclick="blowCandles()">
+
+                    Blow the Candles 🕯️
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- LONG DISTANCE -->
+        <section class="distance-section">
+
+            <div class="section-card">
+
+                <div class="section-icon">🌏</div>
+
+                <h2>From Sri Lanka to Japan</h2>
+
+                <div class="distance-hearts">
+                    A ❤️ S
+                </div>
+
+                <p>
+                    Different countries, different time zones,
+                    but one heart and one love.
+                </p>
+
+                <p>
+                    Distance can never change how much
+                    you mean to me.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- JAPANESE WISH -->
+        <section class="japanese-section">
+
+            <div class="section-card">
+
+                <div class="section-icon">🌸</div>
+
+                <h2>日本語でお祝い</h2>
+
+                <h3>お誕生日おめでとう！</h3>
+
+                <p>
+                    いつも幸せでいてね。
+                    ずっと大好きだよ。
+                </p>
+
+                <p>
+                    Happy Birthday, my love!
+                    I wish you endless happiness.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SURPRISE GIFT -->
+        <section class="gift-section">
+
+            <div class="section-card">
+
+                <div class="section-icon gift-icon">🎁</div>
+
+                <h2>A Little Gift For You</h2>
+
+                <p>I have one more little surprise...</p>
+
+                <button
+                    type="button"
+                    id="gift-button"
+                    onclick="openGift()">
+
+                    Open Your Gift 🎁
+
+                </button>
+
+                <div id="gift-message" class="gift-message hidden">
+
+                    <h3>To My Favourite Person ❤️</h3>
+
+                    <p>
+                        If I could give you one thing in this world, it would be the chance to see yourself through my eyes.
+                    </p>
+
+                    <p>
+                       Then you would understand how special and precious you are to me and how much I love you.
+                    </p>
+
+                    <p>
+                       All I want is to make more beautiful memories with you, laugh with you, and spend more happy moments by your side.
+                    </p>
+
+                    <p>
+                        I love you, today, tomorrow and always! 💙
+                    </p>
+
+                    <div class="gift-hearts">❤️ 💕 💗</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL -->
+        <section class="final-section">
+
+            <div class="final-content">
+
+                <div class="section-icon">💖</div>
+
+                <h1>I Love You!</h1>
+
+                <h2>Forever and Always</h2>
+
+                <p>
+                    You are my favourite chapter
+                    in this beautiful story of life.
+                </p>
+
+                <p>
+                    Made with endless love, just for you.
+                </p>
+
+                <div class="final-hearts">
+                    ❤️ 💕 💗 💖
+                </div>
+
+                <p class="final-date">
+                    December 6, 2026
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
